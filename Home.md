@@ -1,1 +1,1 @@
-Welcome to the proyecto_herramientaIA wiki!
+Nombre: Julio César Luna Díaz
